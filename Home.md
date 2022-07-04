@@ -113,7 +113,7 @@ python tesnet_visualizer.py
 ```
 
 
-# Como comunicarse con los nodos
+# Como comunicarse con los nodos?
 
 * En cada consola tiene un menu donde puede realizar distintas operaciones y observar los logs
 
