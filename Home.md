@@ -69,7 +69,7 @@ $env:PYTHONPATH="debug_visualizer_ip_adrr:port"
 
 **Lavantar un nodo**
 
-
+Se abrira una consola con la que podra interactuar
 
 ```
 python DiSboot.py  -h
