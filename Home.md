@@ -27,8 +27,21 @@ El proyecto ha sido desarrollado en python 3.10.5 siguiendo los requerimientos d
 ```
 git clone https://github.com/0xJuanPa/DiScrapper
 cd DiSrapper
+```
+
+**Instalamos los requisitos opcionales**
+
+```
+pip install -r opt_dbg_requirements.txt
+pip install -r opt_security_requirements.txt
+```
+
+
+**Nos movemos hacia la carpeta con el codigo fuente**
+```
 cd src
 ```
+
 **Annadimos la carpeta actual al PYTHONPATH (para que los submodulos esten disponibles sin instalarlos) con el siguiente comando**
 
 En Linux
