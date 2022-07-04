@@ -140,7 +140,7 @@ Tenga en cuenta que su cliente debe seguir las redirecciones
 Ejemplo
 
 ```
-curl.exe -L --ssl-no-revoke  "https://127.0.0.1:4442/SCRAP/2/https://goo.gle"
+curl -L --ssl-no-revoke  "https://127.0.0.1:4442/SCRAP/2/https://goo.gle"
 ```
 
 
